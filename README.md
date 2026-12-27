@@ -1,4 +1,4 @@
-# Домашнее задание №5-6 по React
+# Домашнее задание №3  по React
 
 **Тема:** Формы на React Hook Form и Zod, TypeScript
 
